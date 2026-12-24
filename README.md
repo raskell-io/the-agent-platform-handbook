@@ -1,4 +1,8 @@
-# The Agent Platform Handbook
+<p align="center">
+  <a href="https://raskell.io/articles/what-an-agent-actually-is/">
+    <img src=".github/assets/banner.png" alt="The Agent Platform Handbook, companion code: One agent, built post by post." width="100%">
+  </a>
+</p>
 
 Reference agent built post-by-post alongside the
 [Agent Platform Handbook series](https://raskell.io/articles/what-an-agent-actually-is/)
