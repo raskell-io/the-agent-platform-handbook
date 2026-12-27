@@ -2,6 +2,7 @@
   "name": "the-agent-platform-handbook",
   "version": "0.1.0",
   "description": "Reference agent built post-by-post alongside The Agent Platform Handbook series at raskell.io.",
+  "license": "MIT",
   "private": true,
   "type": "module",
   "scripts": {
