@@ -293,3 +293,7 @@ get a timeout (`timeout_ms`, 30 seconds by default), so a hung call becomes an
 error the model can work around. `eval.ts` runs with approvals denied and
 keeps its journals in a temporary directory.
 
+
+## License
+
+MIT, see [LICENSE](LICENSE).
